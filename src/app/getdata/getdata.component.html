@@ -1,0 +1,26 @@
+<p>getdata works!</p>
+<h2>this is parent component</h2>
+
+<h1> 
+    {{ courseDetail }}
+</h1>
+
+<button (click)="removeData()">
+    remove data from key 
+
+</button> 
+
+<!-- using click method to navigate to pnf(child) page  -->
+
+<button (click)="goTopnf()">
+    go to pnf page  
+
+</button>
+
+<!-- using router link to navigate to pnf(child) page -->
+<a routerLink="pnf"> go to pnf</a>
+
+
+
+<!-- to declare root component as parent for child component  -->
+<router-outlet></router-outlet>

@@ -1,0 +1,19 @@
+<p>products works!</p>
+<!-- <app-home>
+    
+</app-home> -->
+
+<select [(ngModel)]="selectedColor">
+<option value="red" style="color: red;">  Red </option>
+<option value="green" style="color: green;">  Green </option>
+<option value="blue" style="color: blue;">  Blue </option>
+
+</select>
+
+<div [ngSwitch]="selectedColor">
+  <p *ngSwitchCase="'red'" style="color: red;">You selected Red color</p>
+  <p *ngSwitchCase="'green'" style="color: green;">You selected Green color</p>
+  <p *ngSwitchCase="'blue'" style="color: blue;">You selected Blue color</p>
+  <p *ngSwitchDefault> Please Select a color</p>
+    
+</div>

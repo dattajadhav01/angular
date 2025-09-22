@@ -1,0 +1,28 @@
+<p>templatedriven works!</p>
+
+<form >
+    <label> name</label>
+    <input type="text" name="name" [(ngModel)]="user.name" /> 
+
+<br>
+<br>    
+    <label> email</label>
+    <input type="email" name="email" [(ngModel)]="user.email" />    
+
+<br>
+<br>
+    <button (click)="submit()"> submit </button>     
+
+
+</form> 
+<div style="margin-top: 20px;"> 
+
+<h2>
+  name  {{ user.name }}  
+</h2>
+<br>
+<br>
+<h3>
+  email {{ user.email }}     
+</h3>
+</div>

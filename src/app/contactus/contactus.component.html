@@ -1,0 +1,36 @@
+<p>
+    hello contactus works!
+
+</p>
+
+<select [(ngModel)]="selectedColor">
+<option value="red" style="color: red;">  Red </option>
+<option value="green" style="color: green;">  Green </option>
+<option value="blue" style="color: blue;">  Blue </option>
+
+</select>
+
+<div [ngSwitch]="selectedColor">
+  <p *ngSwitchCase="'red'" style="color: red;">You selected Red color</p>
+  <p *ngSwitchCase="'green'" style="color: green;">You selected Green color</p>
+  <p *ngSwitchCase="'blue'" style="color: blue;">You selected Blue color</p>
+  <p *ngSwitchDefault> Please Select a color</p>
+    
+</div>
+<h2> please select a city  </h2>
+<select [(ngModel)]="selectedcity">
+<option value="">-- select city --</option>
+<option value="pune" style="color: red;">  pune  </option>
+<option value="mumbai" style="color: green;">  mumbai </option>
+<option value="kolhapur" style="color: blue;">  kolhapur</option>
+
+</select>
+
+<div [ngSwitch]="selectedcity">
+    
+  <p *ngSwitchCase="'pune'" style="color: red;">You selected pune city</p>
+  <p *ngSwitchCase="'mumbai'" style="color: green;">You selected mumbai city</p>
+  <p *ngSwitchCase="'kolhapur'" style="color: blue;">You selected kolhapur city </p>
+  <p *ngSwitchDefault> Please Select a city</p>
+    
+</div>

@@ -1,0 +1,40 @@
+<p>
+    hello profile works!</p>
+
+
+    <button (click)="showtext()"> show text</button>
+
+    <button (click)="hidetext()"> hide text </button>
+    <button (click)="toggletext()"> toggletext </button>
+
+    <h2 *ngIf="showtextvalue "> 
+        hello we are using *ngIf directive
+    </h2>
+
+
+    <div *ngFor="let fruit of fruits">
+        
+        <h1> 
+            {{fruit.name}}
+        </h1>
+    <h3 style="color:red">    {{fruit.color}}
+    </h3>
+    </div>
+    
+    <div>
+        <h2 style="font-size: 50px; color : blueviolet">
+            {{infotech}}
+        </h2>
+    </div>
+
+    <div style="border: 1px solid; color: black ; padding: 10px; margin-top: 10px; width: 500px; " *ngFor="let blog of blogs">
+        <h1>
+           Title :  {{blog.title}} 
+        </h1>
+        <h4>
+          Author :  {{blog.author}}
+        </h4>
+        <span> 
+           content : {{blog.content}}
+        </span>
+    </div>

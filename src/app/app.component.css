@@ -1,0 +1,11 @@
+.special-text {
+    font-weight: bold ; 
+    font-size: 1.2rem ;
+    color: blue ;
+}
+
+.modified-border {
+    border: 2px solid red ;
+    padding: 10px ;
+
+}

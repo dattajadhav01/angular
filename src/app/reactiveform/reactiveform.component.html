@@ -1,0 +1,38 @@
+<p>reactiveform works!</p>
+
+
+<div>
+    <form [formGroup]="userform">
+        <div>
+            <label>Name</label>
+            <input type="text" formControlName="name">
+        </div >
+        <div *ngIf="userform.get('name')?.invalid && userform.get('name')?.touched">
+        name is required
+        </div>
+        <br>
+        <br>
+
+        <div>
+            <label> Email </label>
+            <input type="email" formControlName = "email"/>
+
+        </div>
+        <div *ngIf="userform.get('email')?.invalid && userform.get('email')?.touched">
+            valid email is required
+        </div>
+        <button (click)="submit()" type="submit" [disabled]="userform.invalid">Submit </button>
+    </form>
+    
+    <div style="margin-top: 20px;">
+<h2>
+    Name :{{ userform.get('name')?.value}}
+
+</h2>
+<br> 
+<h2>
+    email : {{ userform.get('email')?.value}}
+</h2>
+    </div>
+
+</div>
